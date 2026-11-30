@@ -80,7 +80,7 @@ You can use two different photos: a portrait on the home page and a candid one o
 
 ## 5. Still to do, and things to keep true
 
-- The **$750 introductory rate** wording is confirmed (2026-11-23): $250 retainer, and the $500 balance due 4 weeks before the due date. Keep it matching the contract.
+- The package is the **Grounded Birth Package** at a **$2,000 standard rate** (set 2026-11-29): $250 retainer, and the $1,750 balance due 4 weeks before the due date. Keep it matching the contract.
 - Service area confirmed: **Lake, Sonoma, and Napa Counties**. Confirm whether travel beyond those counties is offered.
 - Your CPR certification (American Red Cross, valid until **November 17, 2028**) is on the About page. Renew it before then, or take the CPR sentence and the CPR line off the page.
 - Free consultation: decided. The site says the first consultation is free, with no obligation.

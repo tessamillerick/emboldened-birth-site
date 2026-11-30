@@ -68,7 +68,7 @@ If the change touches `assets/css/styles.css`, run `python3 tools/stamp-css-vers
 
 ## Launch checklist
 
-- [x] Public wording for the **$750 introductory rate** confirmed by Tessa 2026-11-23: $250 retainer, and the $500 balance due 4 weeks before the due date.
+- [x] Package renamed **Grounded Birth Package** and price set to **$2,000 standard rate** (no longer introductory) by Tessa 2026-11-29: $250 retainer, and the $1,750 balance due 4 weeks before the due date. (Was $750 introductory, confirmed 2026-11-23.)
 - [x] Free consultation decided (2026-11-10): the site advertises a free, no-obligation first consultation.
 - [x] Service area confirmed: **Lake, Sonoma, and Napa Counties** (Napa added 2026-11-23). The site lists the Lake County cities by name. Confirm whether travel beyond those counties is offered.
 - [x] Training sentence confirmed by Tessa 2026-11-23: DONA-approved Birth Doula Workshop with Birthing Gently (Tara Campbell), working toward CD(DONA). Do not call Tessa a certified doula until CD(DONA) is complete.
