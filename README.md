@@ -74,7 +74,7 @@ If the change touches `assets/css/styles.css`, run `python3 tools/stamp-css-vers
 - [x] Training sentence confirmed by Tessa 2026-11-23: DONA-approved Birth Doula Workshop with Birthing Gently (Tara Campbell), working toward CD(DONA). Do not call Tessa a certified doula until CD(DONA) is complete.
 - [x] CPR added to the About page (2026-11-17): American Red Cross Adult and Pediatric First Aid/CPR/AED, **valid until 2028-11-17**. Before then, renew it or remove the CPR sentence and the CPR line in the facts list.
 - [x] Backup doula: **every mention removed 2026-11-23 at Tessa's request** (Home package list, Services list and descriptions, About), until she has a backup she knows is reliable. Put it back then.
-- [ ] Add Tessa's portrait (launched without it, 2026-11-23). The home page and About page each have a framed spot that currently holds a botanical print; see “Add your portrait” in `TESSA-START-HERE.md`. No stock photos or client images.
+- [x] Add Tessa's portrait (added 2026-12-05 as `assets/img/tessa-portrait.jpg`, on Home and About; see “Add your portrait” in `TESSA-START-HERE.md` to swap it).
 - [x] `noindex` removed from every page except `404.html` (2026-11-23).
 - [x] `robots.txt` allows search engines and names the sitemap (2026-11-23).
 - [x] `CNAME` file and DNS records (2026-11-23). **Never change or remove Proton mail records**: MX, SPF, DKIM CNAMEs, DMARC, and the Proton verification TXT.

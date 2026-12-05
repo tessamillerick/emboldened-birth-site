@@ -57,7 +57,7 @@ Your local Git identity is already set to `Tessa Millerick <tessamillerick@users
 
 ## 4. Add your portrait
 
-The home page and the About page each have an arch-shaped frame for your photo. Until you add one, it shows a botanical print.
+The home page and the About page each have an arch-shaped frame for your photo. Your photo (`assets/img/tessa-portrait.jpg`) is in both now; follow these steps to swap in a different one.
 
 1. Pick a warm, natural-light photo in portrait (vertical) orientation, at least 1000 × 1250 pixels. The frame crops to a 4:5 shape and rounds off the top corners into an arch, so your face should sit in the middle, with some room above your head.
 2. Save it in the site folder as `assets/img/tessa-portrait.jpg`.
@@ -84,7 +84,6 @@ You can use two different photos: a portrait on the home page and a candid one o
 - Service area confirmed: **Lake, Sonoma, and Napa Counties**. Confirm whether travel beyond those counties is offered.
 - Your CPR certification (American Red Cross, valid until **November 17, 2028**) is on the About page. Renew it before then, or take the CPR sentence and the CPR line off the page.
 - Free consultation: decided. The site says the first consultation is free, with no obligation.
-- Add your portrait (section 4).
 - No backup doula is mentioned anywhere on the site until you have a backup you know is reliable. Ask to have it put back then.
 - Don't call yourself a certified doula until CD(DONA) is complete.
 
