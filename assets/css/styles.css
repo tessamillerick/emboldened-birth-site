@@ -1687,7 +1687,7 @@ a.contact-method:hover .contact-method__go::after {
     left: 0;
     z-index: 60;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     padding-bottom: env(safe-area-inset-bottom, 0px);
     border-top: 1px solid var(--rule-on-dark);
     background: var(--evergreen);
